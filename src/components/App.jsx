@@ -1,113 +1,36 @@
-import AboutMe from './AboutMe.jsx'
-import TechStack from './TechStack.jsx'
-import Experience from './Experience.jsx'
-import '../styles/App.css'
-import Current from './Current.jsx'
-import ProjectCard from './ProjectCard.jsx'
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
-import ProjectPage from './ProjectPage'; 
-import Navbar from './Navbar';
-import Education from './Education';
-import projects from './projectsData';
-import {useEffect, useState} from 'react';
+import '../styles/terminal.css';
+import TickerTape from './TickerTape.jsx';
+import Hero from './Hero.jsx';
+import Positions from './Positions.jsx';
+import Book from './Book.jsx';
+import Instruments from './Instruments.jsx';
+import Education from './Education.jsx';
+import Contact from './Contact.jsx';
 
-function AppContent() {
-  const [currentSection, setCurrentSection] = useState('about');
-  const location = useLocation();
-
-  useEffect(() => {
-    const handleScroll = () => {
-      const sections = ['about', 'education', 'tech-stack', 'experience', 'projects'];
-      let closestSection = null;
-      let minDistance = Infinity;
-      sections.forEach(section => {
-        const element = document.querySelector(`.${section}-section`);
-        if (element) {
-          const distance = Math.abs(element.getBoundingClientRect().top);
-          if (distance < minDistance && element.getBoundingClientRect().top <= window.innerHeight / 2) {
-            minDistance = distance;
-            closestSection = section;
-          }
-        }
-      });
-      setCurrentSection(closestSection || 'about');
-    };
-    window.addEventListener('scroll', handleScroll);
-    handleScroll();
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
-  useEffect(() => {
-    if (location.pathname === '/') {
-      const element = document.querySelector(`.${currentSection}-section`);
-      if (element) element.focus();
-    }
-  }, [currentSection, location.pathname]);
-
-  return (
-    <div className="portfolio-container">
-      <Navbar currentSection={currentSection} />
-      <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center' }}>
-        <Routes>
-          <Route path="/" element={
-            <main>
-              <section className="about-section">
-                <AboutMe />
-              </section>
-
-              <section className='education-section'>
-                <Education />
-              </section>
-
-              <section className="tech-stack-section">
-                <TechStack />
-              </section>
-
-              <section className="experience-section">
-                <Experience />
-              </section>
-
-              <section className="projects-section">
-                <div className="projects-header">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                    <path d="M9 9h6v6H9z"></path>
-                  </svg>
-                  <h2>Featured Projects</h2>
-                </div>
-                <div className="horizontal-line"></div>
-                <div className="projects-grid">
-                  {projects.map((project) => (
-                    <ProjectCard
-                      key={project.id}
-                      projectId={project.id}
-                      projectName={project.name}
-                      date={project.dates}
-                      description={project.description}
-                      githubLink={project.githubLink}
-                      demoLink={project.demoLink}
-                      techStack={project.techStack.map((tech, idx) => (
-                        <p key={idx} className={tech.toLowerCase().replace(/[^a-z0-9]/g, '-')}>{tech}</p>
-                      ))}
-                    />
-                  ))}
-                </div>
-              </section>
-            </main>
-          } />
-          <Route path="/projects/:projectId" element={<ProjectPage />} />
-        </Routes>
+const App = () => (
+  <div className="terminal-root">
+    <TickerTape />
+    <nav className="nav">
+      <a href="#top" className="nav-sym" style={{ textDecoration: 'none' }}>
+        AAYUSH SHARMA <span className="dot">●</span>
+      </a>
+      <div className="nav-links">
+        <a href="#education">EDU</a>
+        <a href="#experience">EXPERIENCE</a>
+        <a href="#stack">STACK</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#contact">CONTACT</a>
       </div>
+    </nav>
+    <div className="page">
+      <Hero />
+      <Education />
+      <Positions />
+      <Instruments />
+      <Book />
+      <Contact />
     </div>
-  )
-}
+  </div>
+);
 
-function App() {
-  return (
-    <Router>
-      <AppContent />
-    </Router>
-  )
-}
-
-export default App
+export default App;

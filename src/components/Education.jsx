@@ -1,34 +1,56 @@
-import React from 'react'
-import '../styles/Education.css'
-import UmichLogo from '../assets/Umich.png'
+const COURSEWORK = [
+  'Data Structures & Algorithms',
+  'Distributed Systems',
+  'Computer Architecture',
+  'Software Engineering',
+  'Linear Algebra',
+  'Calculus III',
+  'Practical Data Science',
+  'Statistics',
+];
 
-const Education = () => {
-  return (
-    <div className="education-section">
-      <div className="education-header">
-        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-          <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
-          <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/>
-        </svg>
-        <h2>Education</h2>
+const Education = () => (
+  <section id="education">
+    <div className="sec-head">
+      <span className="idx">01</span>
+      <h2>EDUCATION</h2>
+      <span className="line"></span>
+    </div>
+    <p className="sec-sub">// university of michigan, ann arbor</p>
+
+    <div className="edu-panel">
+      <div className="edu-head">
+        <span className="school">UNIVERSITY OF MICHIGAN</span>
+        <span className="degree">BSE, Computer Science · College of Engineering</span>
+        <span className="spacer"></span>
+        <span className="status open">EXP 05/2027</span>
       </div>
-      <div className="horizontal-line"></div>
-      <div className="education-grid">
-        <div className="education-card">
-          <div className="education-school">University of Michigan</div>
-          <div className="education-degree">Bachelor of Science in Engineering in Computer Science</div>
-          <div className="education-dates">2024 - 2027</div>
-          <div className="education-details">
-            <ul>
-              <li><span>GPA:</span> 4.0</li>
-              <li><span>Relevant Coursework:</span> Data Structures & Algorithms, Computer Organization & Architecture, Web Systems, Practical Data Science, Software Engineering</li>
-              <li><span>Dean's List:</span> Fall 2024, Winter 2025</li>
-            </ul>
+      <div className="edu-body">
+        <div className="edu-stats">
+          <div className="edu-stat">
+            <div className="label">GPA</div>
+            <div className="value">3.98<span className="dir">▲</span></div>
+          </div>
+          <div className="edu-stat">
+            <div className="label">CLASS OF</div>
+            <div className="value">2027</div>
+          </div>
+          <div className="edu-stat">
+            <div className="label">LOCATION</div>
+            <div className="value">ANN ARBOR, MI</div>
+          </div>
+        </div>
+        <div className="edu-coursework">
+          <div className="label">RELEVANT COURSEWORK</div>
+          <div className="position-tags">
+            {COURSEWORK.map((c) => (
+              <span className="tag" key={c}>{c}</span>
+            ))}
           </div>
         </div>
       </div>
     </div>
-  )
-}
+  </section>
+);
 
-export default Education
+export default Education;
