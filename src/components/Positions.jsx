@@ -17,7 +17,7 @@ const POSITIONS = [
     status: 'open',
     statusLabel: 'ACTIVE',
     bullets: [
-      'Led design reviews to re-architect Java/Spring distributed messaging services — built a low-latency reconciliation algorithm that eliminated dropped and orphaned messages, saving an estimated ~52 engineer-weeks annually.',
+      'Led design reviews to re-architect Java/Spring distributed messaging services — built low-latency reconciliation algorithms to decorate messages and helped eliminate dropped and orphaned messages, saving an estimated ~52 engineer-weeks annually.',
       'Consolidated high-volume Returns, Reviews, and seller workflows into a centralized messaging hub across React, TypeScript, Java, and Spring — a single experience for millions of sellers.',
       'Architected a recovery system to replay 140M+ failed production messages — dynamic capacity allocation, batched orchestration, and automated failure detection.',
       'Helped migrate asynchronous messaging to a real-time architecture.',

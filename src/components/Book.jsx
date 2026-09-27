@@ -19,7 +19,7 @@ const PROJECTS = [
     stats: [
       { label: 'UMICH', value: '1ST 🏆' },
       { label: 'US', value: '13TH' },
-      { label: 'GLOBAL', value: 'TOP 50/3,500+' },
+      { label: 'GLOBAL', value: 'TOP 50' },
     ],
     tags: ['Python', 'Probability', 'Modeling'],
   },
@@ -54,28 +54,6 @@ const PROJECTS = [
       { label: 'LANG', value: 'PYTHON' },
     ],
     tags: ['Python', 'Distributed'],
-  },
-  {
-    name: 'ML Trading Signal Models',
-    date: '11/2025 — 05/2026',
-    body: 'XGBoost, Random Forest, and linear models for trading signal prediction — feature engineering, hyperparameter tuning, cross-validation. Integrated into a custom backtester that consistently beat buy-and-hold baselines.',
-    stats: [
-      { label: 'AUC', value: '0.69' },
-      { label: 'VS BUY-HOLD', value: 'OUTPERF ▲' },
-      { label: 'LANG', value: 'PYTHON' },
-    ],
-    tags: ['Python', 'scikit-learn'],
-  },
-  {
-    name: 'ProjectVerse',
-    date: '05/2025 — 07/2025',
-    body: 'Social platform for developers to showcase projects and generate custom portfolios — React frontend, Express and PostgreSQL backend, with dozens of user-submitted projects.',
-    stats: [
-      { label: 'VISITORS', value: '2,000+' },
-      { label: 'USERS', value: '200+' },
-      { label: 'DB', value: 'POSTGRES' },
-    ],
-    tags: ['React', 'Express', 'PostgreSQL'],
   },
   {
     name: 'Code Collab',
