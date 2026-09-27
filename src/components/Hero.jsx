@@ -1,10 +1,5 @@
 const Hero = () => (
   <header className="hero" id="top">
-    <div className="hero-tag">
-      <span className="pulse"></span>
-      OPEN TO OPPORTUNITIES · SOFTWARE ENGINEERING / QUANT DEV
-    </div>
-
     <h1>
       AAYUSH SHARMA<span className="cursor-block"></span>
     </h1>
@@ -52,10 +47,6 @@ const Hero = () => (
         <div className="term-line"><span className="prompt">$</span> cat interests.txt</div>
         <div className="term-out">
           data structures &amp; algorithms · distributed systems · low-latency systems · financial markets · machine learning
-        </div>
-        <div className="term-line"><span className="prompt">$</span> echo $STATUS</div>
-        <div className="term-out">
-          open to software engineering and quant dev conversations
         </div>
         <div className="term-line">
           <span className="prompt">$</span> <span className="cursor-block term-cursor"></span>

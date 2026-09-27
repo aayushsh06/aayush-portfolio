@@ -1,5 +1,4 @@
 const TICKS = [
-  { sym: 'STATUS', val: 'OPEN TO SWE + QUANT ROLES', chg: '●', dir: 'up' },
   { sym: 'EDU', val: 'UNIVERSITY OF MICHIGAN, CS \'27', chg: '', dir: 'up' },
   { sym: 'GPA', val: '3.98 / 4.00', chg: '▲', dir: 'up' },
   { sym: 'NOW', val: 'SDE INTERN @ AMAZON', chg: '', dir: 'up' },
