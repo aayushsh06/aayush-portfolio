@@ -7,7 +7,10 @@ const TICKS = [
 ];
 
 const TickerTape = () => {
-  const items = [...TICKS, ...TICKS];
+  // The animation slides the track left by 50% then resets, so the first
+  // half must be wider than any viewport — repeat the list to guarantee it.
+  const half = Array.from({ length: 3 }, () => TICKS).flat();
+  const items = [...half, ...half];
   return (
     <div className="ticker-wrap" aria-hidden="true">
       <div className="ticker-track">
