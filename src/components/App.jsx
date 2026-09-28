@@ -5,6 +5,7 @@ import Positions from './Positions.jsx';
 import Book from './Book.jsx';
 import Instruments from './Instruments.jsx';
 import Education from './Education.jsx';
+import Honors from './Honors.jsx';
 import Contact from './Contact.jsx';
 
 const App = () => (
@@ -19,6 +20,7 @@ const App = () => (
         <a href="#experience">EXPERIENCE</a>
         <a href="#stack">STACK</a>
         <a href="#projects">PROJECTS</a>
+        <a href="#honors">HONORS</a>
         <a href="#contact">CONTACT</a>
       </div>
     </nav>
@@ -28,6 +30,7 @@ const App = () => (
       <Positions />
       <Instruments />
       <Book />
+      <Honors />
       <Contact />
     </div>
   </div>

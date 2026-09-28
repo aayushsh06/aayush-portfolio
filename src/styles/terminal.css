@@ -874,3 +874,45 @@ section {
     order: 5;
   }
 }
+
+/* Honors spec-sheet */
+.honors-panel {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg-panel);
+  overflow: hidden;
+}
+
+.honor-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 16px;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.honor-row:last-child {
+  border-bottom: none;
+}
+
+.honor-name {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.honor-detail {
+  font-size: 0.72rem;
+  color: var(--text-dim);
+}
+
+.honor-row .spacer {
+  flex: 1;
+}
+
+.honor-date {
+  font-size: 0.66rem;
+  color: var(--text-faint);
+  letter-spacing: 0.06em;
+}

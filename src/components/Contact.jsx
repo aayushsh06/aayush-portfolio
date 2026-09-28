@@ -1,7 +1,7 @@
 const Contact = () => (
   <section id="contact">
     <div className="sec-head">
-      <span className="idx">05</span>
+      <span className="idx">06</span>
       <h2>CONTACT</h2>
       <span className="line"></span>
     </div>
