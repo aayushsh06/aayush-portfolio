@@ -24,6 +24,11 @@ const HONORS = [
     detail: 'Perfect Score · 1 of ~400 out of 165,000 test takers',
     date: '05/2023',
   },
+  {
+    name: 'CONGRESSIONAL APP CHALLENGE',
+    detail: 'First Runner-Up · Troy, MI',
+    date: '11/2022',
+  },
 ];
 
 const Honors = () => (

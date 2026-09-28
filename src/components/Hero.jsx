@@ -7,8 +7,8 @@ const Hero = () => (
     <p className="hero-sub">
       Software engineer who likes tackling{' '}
       <span className="hl">challenging problems</span> — from data structures
-      &amp; algorithms to <span className="hl">distributed systems</span>,
-      machine learning, and more. Currently an SDE intern at{' '}
+      &amp; algorithms to distributed systems, machine learning, and more.
+      Currently an SDE intern at{' '}
       <span className="hl">Amazon</span>; joining{' '}
       <span className="hl">Citadel Securities</span> as a Software Engineer
       Intern in Summer 2027.
@@ -49,9 +49,9 @@ const Hero = () => (
         <div className="term-out">
           data structures &amp; algorithms · distributed systems · low-latency systems · financial markets · machine learning
         </div>
-        <div className="term-line"><span className="prompt">$</span> cat honors.txt</div>
+        <div className="term-line"><span className="prompt">$</span> head -c 100 honors.txt</div>
         <div className="term-out">
-          Jump Trading Probability Cup: 1st @ UMich, top 50 global · USACO Gold · Meta AI Hackathon: 2nd
+          Jump Trading Probability Cup: 1st @ UMich, top 50 global · USACO Gold · Meta AI Hackathon: 2nd · Y Comb… <span className="dim">[truncated — full list in §05 HONORS]</span>
         </div>
         <div className="term-line">
           <span className="prompt">$</span> <span className="cursor-block term-cursor"></span>

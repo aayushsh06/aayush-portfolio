@@ -875,6 +875,11 @@ section {
   }
 }
 
+.term-out .dim {
+  color: var(--text-faint);
+  font-style: italic;
+}
+
 /* Honors spec-sheet */
 .honors-panel {
   border: 1px solid var(--border);
