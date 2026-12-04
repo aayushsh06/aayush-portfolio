@@ -1,7 +1,7 @@
 const GROUPS = [
   {
     title: 'LANGUAGES',
-    items: ['C++', 'Python', 'Java', 'Go', 'SQL', 'Bash'],
+    items: ['Python', 'C++', 'Java', 'Go', 'SQL', 'Bash'],
   },
   {
     title: 'FRAMEWORKS & LIBRARIES',
@@ -16,7 +16,7 @@ const GROUPS = [
 const Instruments = () => (
   <section id="stack">
     <div className="sec-head">
-      <span className="idx">03</span>
+      <span className="idx">04</span>
       <h2>STACK</h2>
       <span className="line"></span>
     </div>

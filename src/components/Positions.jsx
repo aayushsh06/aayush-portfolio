@@ -12,7 +12,7 @@ const POSITIONS = [
   },
   {
     sym: 'AMAZON',
-    desc: 'Software Development Engineer — Intern / Co-op',
+    desc: 'Jr. Software Development Engineer III',
     period: '06/2025 — PRESENT · DETROIT, MI',
     status: 'open',
     statusLabel: 'ACTIVE',
@@ -35,7 +35,7 @@ const POSITIONS = [
       'Machine learning on large-scale geospatial datasets for flood prediction — improved model accuracy by 30% with simulated land-use features.',
       'Python data pipelines for raster processing, external API integration, and automated feature extraction.',
       'Produced a high-resolution dasymetric population map of the contiguous U.S. using parallel processing.',
-      'Presented at the NSF Civic Innovation Challenge.',
+      'Contributed to work presented at the NSF Civic Innovation Challenge.',
     ],
     tags: ['Python', 'ML', 'Data Pipelines', 'Research'],
   },

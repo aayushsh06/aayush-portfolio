@@ -8,7 +8,7 @@ const Hero = () => (
       Software engineer who likes tackling{' '}
       <span className="hl">challenging problems</span> — from data structures
       &amp; algorithms to distributed systems, machine learning, and more.
-      Currently an SDE intern at{' '}
+      Currently a Jr. SDE III at{' '}
       <span className="hl">Amazon</span>; joining{' '}
       <span className="hl">Citadel Securities</span> as a Software Engineer
       Intern in Summer 2027.
@@ -16,7 +16,7 @@ const Hero = () => (
 
     <div className="hero-meta">
       <span><b>EDU</b> — University of Michigan, CS '27</span>
-      <span><b>NOW</b> — SDE Intern @ Amazon</span>
+      <span><b>NOW</b> — Jr. SDE III @ Amazon</span>
       <span><b>NEXT</b> — Citadel Securities, Summer '27</span>
       <span><b>STACK</b> — C++ / Python / Java / Go</span>
     </div>
@@ -43,11 +43,11 @@ const Hero = () => (
       <div className="term-body">
         <div className="term-line"><span className="prompt">$</span> whoami</div>
         <div className="term-out">
-          CS junior at Michigan (GPA 3.98) · SDE intern at Amazon · incoming SWE intern at Citadel Securities
+          CS junior at Michigan (GPA 3.98) · Jr. SDE III at Amazon · incoming SWE intern at Citadel Securities
         </div>
         <div className="term-line"><span className="prompt">$</span> cat interests.txt</div>
         <div className="term-out">
-          data structures &amp; algorithms · distributed systems · low-latency systems · financial markets · machine learning
+          research · distributed systems · low-latency systems · financial markets · machine learning
         </div>
         <div className="term-line"><span className="prompt">$</span> cat honors.txt</div>
         <div className="term-out">

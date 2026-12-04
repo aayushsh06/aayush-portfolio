@@ -1,7 +1,7 @@
 const TICKS = [
   { sym: 'EDU', val: 'UNIVERSITY OF MICHIGAN, CS \'27', chg: '', dir: 'up' },
   { sym: 'GPA', val: '3.98 / 4.00', chg: '▲', dir: 'up' },
-  { sym: 'NOW', val: 'SDE INTERN @ AMAZON', chg: '', dir: 'up' },
+  { sym: 'NOW', val: 'JR. SDE III @ AMAZON', chg: '', dir: 'up' },
   { sym: 'NEXT', val: 'CITADEL SECURITIES · SUMMER \'27', chg: '', dir: 'up' },
   { sym: 'LOC', val: 'ANN ARBOR, MI', chg: '', dir: 'flat' },
 ];

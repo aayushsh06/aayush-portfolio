@@ -1,5 +1,10 @@
 const HONORS = [
   {
+    name: 'SUSQUEHANNA PREDICTIONS CUP',
+    detail: 'Top 3% of ~2,000 traders · +78% return',
+    date: '11/2026',
+  },
+  {
     name: 'JUMP TRADING PROBABILITY CUP',
     detail: '1st Place at UMich · 13th in the US · Top 50 of 3,500+ globally',
     date: '07/2026',
@@ -34,7 +39,7 @@ const HONORS = [
 const Honors = () => (
   <section id="honors">
     <div className="sec-head">
-      <span className="idx">05</span>
+      <span className="idx">06</span>
       <h2>HONORS</h2>
       <span className="line"></span>
     </div>

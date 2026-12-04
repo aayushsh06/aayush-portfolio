@@ -1,17 +1,17 @@
 const Contact = () => (
   <section id="contact">
     <div className="sec-head">
-      <span className="idx">06</span>
+      <span className="idx">07</span>
       <h2>CONTACT</h2>
       <span className="line"></span>
     </div>
     <p className="sec-sub">// inbox open</p>
 
     <div className="contact-panel">
-      <h3>LET'S TALK SYSTEMS & MARKETS</h3>
+      <h3>LET'S TALK</h3>
       <p>
-        Recruiting for software engineering or quant dev, distributed systems,
-        or just an interesting problem — I read everything.
+        Software engineering, quant dev, research, or just an interesting
+        problem.
       </p>
       <div className="contact-actions">
         <a className="btn buy" href="mailto:aayushksharma2006@gmail.com">▶ SEND EMAIL</a>
